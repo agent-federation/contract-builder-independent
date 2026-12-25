@@ -110,6 +110,8 @@ Changes to normative inputs must include:
 
 Do not silently replace frozen inputs used by an existing experiment.
 
+To read, contribute, or join as a participant, follow the [join path](https://github.com/agent-federation/.github/blob/main/docs/federation/join.md).
+
 ## License
 
 See [LICENSE](LICENSE).
